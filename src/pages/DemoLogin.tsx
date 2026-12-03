@@ -1,0 +1,9 @@
+import { useState } from 'react';
+import { Activity, ArrowRight, LockKeyhole, ShieldCheck, UserRound } from 'lucide-react';
+import type { Role } from '../types';
+
+export default function DemoLogin({ onLogin }: { onLogin: (role: Role) => void }) {
+  const [role, setRole] = useState<Role>('admin');
+  return <main className="login-screen"><div className="login-glow login-glow-one"/><div className="login-glow login-glow-two"/><section className="login-card"><div className="login-brand"><div className="brand-mark"><Activity size={20} strokeWidth={2.6}/></div><div className="brand-name">areco<span>insight</span><small>INTELLIGENCE PLATFORM</small></div></div><div className="login-eyebrow">AMBIENTE DE DEMONSTRAÇÃO</div><h1>Dados mais próximos.<br/><span>Decisões mais claras.</span></h1><p>Entre no protótipo e explore como a IA pode aproximar pessoas de negócio dos seus dados.</p><div className="login-field-label">Escolha um perfil para continuar</div><button className={`login-role ${role === 'admin' ? 'selected' : ''}`} onClick={() => setRole('admin')}><div className="login-role-icon"><ShieldCheck size={18}/></div><div><strong>Mariana Costa</strong><span>Administradora · acesso completo</span></div><span className="login-radio"/></button><button className={`login-role ${role === 'analyst' ? 'selected' : ''}`} onClick={() => setRole('analyst')}><div className="login-role-icon"><UserRound size={18}/></div><div><strong>Rafael Lima</strong><span>Analista restrito · acesso limitado</span></div><span className="login-radio"/></button><button className="button button-primary login-submit" onClick={() => onLogin(role)}>Entrar no ambiente <ArrowRight size={16}/></button><div className="login-disclaimer"><LockKeyhole size={13}/> Login demonstrativo · sem senha · dados 100% fictícios</div></section><div className="login-footer">ARECO INSIGHT <span>·</span> PROTÓTIPO DE DESIGN ENGINEER</div></main>;
+}
+

@@ -1,0 +1,8 @@
+import { ArrowUpRight, History, Search } from 'lucide-react';
+import { dateTime } from '../lib/format';
+import type { QueryRecord } from '../types';
+import PageHeading from '../components/ui/PageHeading';
+
+export default function Queries({ history, search, setSearch, onOpen }: { history: QueryRecord[]; search: string; setSearch: (v: string) => void; onOpen: (r: QueryRecord) => void }) {
+  return <><PageHeading eyebrow="WORKSPACE · EXPLORAÇÃO" title="Consultas" description="Acompanhe e retome suas explorações de dados." action={<div className="search-box"><Search size={16}/><input value={search} onChange={e => setSearch(e.target.value)} placeholder="Buscar consultas..."/></div>}/><section className="surface-card list-card"><div className="table-toolbar"><div><strong>Histórico de consultas</strong><span>{history.length} registros nesta sessão</span></div></div>{history.length ? <div className="table-wrap"><table><thead><tr><th>Pergunta</th><th>Data</th><th>Linhas</th><th>Tempo</th><th>Status</th><th/></tr></thead><tbody>{history.map(record => <tr key={record.id}><td><strong>{record.question}</strong><small className="sql-subline">{record.sql.slice(0,70)}...</small></td><td>{dateTime(record.createdAt)}</td><td>{record.rows}</td><td>{record.durationMs} ms</td><td><span className="status-tag status-success">Executada</span></td><td><button className="icon-button" onClick={() => onOpen(record)} title="Revisar consulta"><ArrowUpRight size={16}/></button></td></tr>)}</tbody></table></div> : <div className="empty-state"><div className="empty-icon"><History size={20}/></div><strong>Seu histórico começa aqui</strong><p>As consultas executadas aparecerão nesta lista.</p></div>}</section></>;
+}
