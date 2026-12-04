@@ -22,15 +22,15 @@ Consulte [`docs/discovery/DISCOVERY.md`](docs/discovery/DISCOVERY.md) para a hip
 
 ## O que está implementado
 
-<img width="578" height="939" alt="Captura de tela 2026-12-04 092436" src="https://github.com/user-attachments/assets/4480b628-b5ed-4d95-a396-c983b49f6805" />
-<img width="1915" height="940" alt="Captura de tela 2026-12-04 092414" src="https://github.com/user-attachments/assets/65de06fa-d6d3-4fb6-8ddb-088c21b212f9" />
-<img width="387" height="849" alt="Captura de tela 2026-12-04 092326" src="https://github.com/user-attachments/assets/91761e85-fd9b-4b91-8162-f9cfd507baa3" />
-<img width="675" height="928" alt="Captura de tela 2026-12-04 092232" src="https://github.com/user-attachments/assets/46496878-eea0-4c5e-bd73-9eec0f351319" />
-<img width="704" height="913" alt="Captura de tela 2026-12-04 092227" src="https://github.com/user-attachments/assets/d00230e9-f0ef-4ab4-92a8-fedc98651ba7" />
-<img width="1919" height="940" alt="Captura de tela 2026-12-04 092158" src="https://github.com/user-attachments/assets/fc6f7b86-61ce-4b37-a1dd-b9f998651d2f" />
-<img width="1914" height="939" alt="Captura de tela 2026-12-04 092145" src="https://github.com/user-attachments/assets/930eedb1-14e1-4478-95ec-9ac7f0c2e2ea" />
-<img width="1919" height="937" alt="Captura de tela 2026-12-04 092114" src="https://github.com/user-attachments/assets/d0cffe72-f2f6-4c09-86ca-d30c41fe5b87" />
 <img width="1910" height="936" alt="Captura de tela 2026-12-04 092102" src="https://github.com/user-attachments/assets/d5a5129b-b278-4237-bc98-4dec3d689594" />
+<img width="1919" height="937" alt="Captura de tela 2026-12-04 092114" src="https://github.com/user-attachments/assets/d0cffe72-f2f6-4c09-86ca-d30c41fe5b87" />
+<img width="1914" height="939" alt="Captura de tela 2026-12-04 092145" src="https://github.com/user-attachments/assets/930eedb1-14e1-4478-95ec-9ac7f0c2e2ea" />
+<img width="1919" height="940" alt="Captura de tela 2026-12-04 092158" src="https://github.com/user-attachments/assets/fc6f7b86-61ce-4b37-a1dd-b9f998651d2f" />
+<img width="704" height="913" alt="Captura de tela 2026-12-04 092227" src="https://github.com/user-attachments/assets/d00230e9-f0ef-4ab4-92a8-fedc98651ba7" />
+<img width="675" height="928" alt="Captura de tela 2026-12-04 092232" src="https://github.com/user-attachments/assets/46496878-eea0-4c5e-bd73-9eec0f351319" />
+<img width="387" height="849" alt="Captura de tela 2026-12-04 092326" src="https://github.com/user-attachments/assets/91761e85-fd9b-4b91-8162-f9cfd507baa3" />
+<img width="1915" height="940" alt="Captura de tela 2026-12-04 092414" src="https://github.com/user-attachments/assets/65de06fa-d6d3-4fb6-8ddb-088c21b212f9" />
+<img width="578" height="939" alt="Captura de tela 2026-12-04 092436" src="https://github.com/user-attachments/assets/4480b628-b5ed-4d95-a396-c983b49f6805" />
 
 | Área | Estado | Observação |
 |---|---|---|
