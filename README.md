@@ -1,3 +1,6 @@
+# Vídeo de apresentação
+https://www.youtube.com/watch?v=IcpIo3wElqw
+
 # Areco Insight
 
 **Democratização do acesso aos dados empresariais por meio de IA.** Um protótipo de Design Engineer que transforma perguntas em linguagem natural em propostas SQL transparentes, validadas por regras independentes e executadas somente após aprovação humana.
