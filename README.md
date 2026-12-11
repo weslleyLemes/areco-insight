@@ -140,21 +140,6 @@ A variável `GEMINI_API_KEY` não deve estar no código, no GitHub nem no ZIP. A
 
 IA foi utilizada como apoio para estruturar o discovery, arquitetura, interface e implementação. A responsabilidade humana inclui revisar decisões, validar código, testar permissões e SQL, conferir documentação e corrigir saídas inadequadas. O uso de IA no desenvolvimento será detalhado no roteiro de apresentação; não se afirma que testes com usuários foram realizados.
 
-## Próximos passos
-
-- Testes de integração com modelo e cota reais.
-- Testes adicionais de SQL malicioso, joins, funções e subconsultas.
-- Persistência segura de auditoria e consultas.
-- Autenticação e autorização no servidor.
-- Observabilidade, rate limiting persistente e políticas de retenção.
-- Avaliação com analistas e consultores reais.
-
-## Entrega
-
-- Repositório: a ser criado pelo responsável pelo desafio.
-- Deploy: a ser publicado pelo responsável na própria conta Vercel.
-- Vídeo de demonstração (até 10 minutos): roteiro em [`docs/presentation/VIDEO_SCRIPT.md`](docs/presentation/VIDEO_SCRIPT.md).
-
 ## Estrutura principal
 
 ```text
